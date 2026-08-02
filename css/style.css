@@ -1,0 +1,165 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ header{ 
+    position: relative;
+    background-image: url(../img/home-bg.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 600px;
+     top: 0;
+     left: 0;  
+}
+header::before {
+    content: "";
+    position: absolute;
+     top: 0;
+     left: 0; 
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+nav{
+    position: absolute;
+    width: 100%;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 20px 100px;
+}
+.logo{
+    color: white;
+    font-size: 30px;
+    font-weight: 700;
+    text-decoration: none;
+}
+.logo:hover{
+    color:rgb(216, 215, 215)
+}
+ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    justify-items: flex-end;
+    gap: 30px;
+    list-style: none;
+}
+li a{
+    text-decoration: none;
+    font-size: 22px;
+    color: white;
+}
+li a:hover{
+    color:rgb(216, 215, 215)
+}
+.title{
+    color: white;
+    position: relative;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100%;
+}
+.title h1{
+    font-size: 100px;
+}
+.title p{
+    font-size: 25px;
+}
+section{
+    padding: 0 450px ;
+}
+.history{
+    color: rgb(135, 133, 133);
+    font-weight: 400;
+}
+.history a:hover{
+     color: #0085A1;
+}
+section a{
+    text-decoration: none;
+    color: black;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    
+}
+section a:hover h3 ,
+section a:hover h5{
+    color: #0085A1;
+}
+
+section h3{
+    font-size: 35px;
+    font-weight: 700;
+    margin: 50px 0 0 0;
+}
+section h5 {
+    font-size: 25px;
+    margin: 10px 0;  
+    font-weight: 100; 
+}
+section p{
+    font-size: 20px;  
+    font-weight: 100;
+    margin: 0 0 50px 0;
+}
+button{
+    background-color:#0085A1 ;
+    color: white;
+    padding: 15px 10px;
+    font-weight: 700;
+    font-size: 16px;
+    border: none;
+    text-transform: uppercase;
+    display: block;
+    margin: 30px 0 30px auto;
+}
+button:hover{
+    background-color:#016276 ;
+}
+hr{
+    border:none;
+    height: 1px;
+    background-color: rgb(205, 203, 203);
+}
+footer{
+    padding: 10px 600px;
+}
+
+.icons{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    margin:  20px 0;
+}
+footer a{
+   text-decoration: none;
+}
+.icon{
+    background-color: rgb(25, 40, 66);
+    border-radius: 50%;
+     width: 40px;
+    height: 40px;
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.icon:hover{
+    background-color: #0085A1;
+}
+footer p{
+    color: rgb(135, 133, 133);
+    font-weight: 400;
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 30px;
+}
